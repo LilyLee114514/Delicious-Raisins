@@ -1,0 +1,733 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sun-Maid — California Sun-Dried Raisins</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-cobalt': '#1D4E89',
+        'sun-gold': '#D98218',
+        'light-primary': '#00376C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D4E89',
+        'light-on-primary-container': '#9AC1FF',
+        'light-secondary': '#8C5000',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFA038',
+        'light-on-secondary-container': '#6B3C00',
+        'light-tertiary': '#562C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#773F00',
+        'light-on-tertiary-container': '#FDAD69',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9F6',
+        'light-on-background': '#1A1C1A',
+        'light-surface': '#FAF9F6',
+        'light-surface-dim': '#DBDAD7',
+        'light-surface-bright': '#FAF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F1',
+        'light-surface-container': '#EFEEEB',
+        'light-surface-container-high': '#E9E8E5',
+        'light-surface-container-highest': '#E3E2E0',
+        'light-on-surface': '#1A1C1A',
+        'light-surface-variant': '#DFE2EE',
+        'light-on-surface-variant': '#424750',
+        'light-outline': '#737781',
+        'light-outline-variant': '#C3C6D1',
+        'light-inverse-surface': '#2F312F',
+        'light-inverse-on-surface': '#F1F1EE',
+        'light-inverse-primary': '#A7C8FF',
+        'dark-primary': '#A7C8FF',
+        'dark-on-primary': '#003060',
+        'dark-primary-container': '#1D4E89',
+        'dark-on-primary-container': '#9AC1FF',
+        'dark-secondary': '#FFB873',
+        'dark-on-secondary': '#4A2800',
+        'dark-secondary-container': '#D27C10',
+        'dark-on-secondary-container': '#321900',
+        'dark-tertiary': '#FFB77C',
+        'dark-on-tertiary': '#4D2700',
+        'dark-tertiary-container': '#773F00',
+        'dark-on-tertiary-container': '#FDAD69',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121412',
+        'dark-on-background': '#E3E2E0',
+        'dark-surface': '#121412',
+        'dark-surface-dim': '#121412',
+        'dark-surface-bright': '#383938',
+        'dark-surface-container-lowest': '#0D0F0D',
+        'dark-surface-container-low': '#1A1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#292A29',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E3E2E0',
+        'dark-surface-variant': '#424750',
+        'dark-on-surface-variant': '#C3C6D1',
+        'dark-outline': '#8D919B',
+        'dark-outline-variant': '#424750',
+        'dark-inverse-surface': '#E3E2E0',
+        'dark-inverse-on-surface': '#2F312F',
+        'dark-inverse-primary': '#325F9B',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg': ['38px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@500;600;700&amp;family=Lato:wght@400;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Site Navigation -->
+    <header class="sticky top-0 z-30 border-b border-light-outline-variant bg-light-surface">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin h-16 flex items-center justify-between gap-gutter-lg">
+        <a href="#top" class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-sun-gold text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">wb_sunny</span>
+          <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Sun-Maid</span>
+          <span class="hidden sm:inline font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">California</span>
+        </a>
+
+        <nav aria-label="Primary sections" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#origin" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">California Origin</a>
+          <a href="#sun-drying" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Sun-Drying</a>
+          <a href="#taste-pairings" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Taste &amp; Pairings</a>
+          <a href="#shop" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Shop Raisins</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-with-icon -->
+          <button id="open-bag-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-gutter-md py-gutter-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">shopping_bag</span>
+            <span data-design-text-token="label-lg">Bag (<span id="bag-count" class="tabular-nums">0</span>)</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Hero Section -->
+      <section class="relative overflow-hidden border-b border-light-outline-variant bg-light-on-surface">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBO4dtj5dbakqxbN5xEbnkVldJtwmXDov1KpWFVFs9ntwrUTaGY_hWmlDdUg4uaa7OXtM_giHcLxBI8GVfMIXjW8oRwNrOBEjxgloi-W-7qptp6ONYi6ae_8IakXn8TZCsDS4EiewITLOKWgKx3Az1ulXgw48L7BLCCvMtVXb4rKhP7cGK3c_tAsn4ZcezsrI-Ztc-65QGX89_y5wtxaSdd-__h3XmehBbuwIA0JLGkyHrPdBYYLijNhAlWFDfhyWHMfw" alt="Thompson Seedless grapevines in California&#39;s San Joaquin Valley under golden morning light" class="w-full h-[540px] object-cover opacity-85">
+        <div class="absolute inset-0 bg-gradient-to-r from-light-on-surface/90 via-light-on-surface/65 to-light-on-surface/20"></div>
+        <div class="absolute inset-0 flex items-center">
+          <div class="max-w-7xl mx-auto w-full px-gutter-lg md:px-page-margin">
+            <div class="max-w-xl flex flex-col gap-gutter-lg">
+              <span class="self-start rounded-sm bg-light-surface-container-lowest/95 px-gutter-sm py-gutter-xs font-label text-label-sm text-light-primary uppercase tracking-wider" data-design-text-token="label-sm">
+                San Joaquin Valley · Grower-Owned Since 1912
+              </span>
+              <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-primary text-balance" data-design-text-token="display-lg">
+                Nothing but grapes and California sunshine.
+              </h1>
+              <p class="font-body text-body-lg text-light-surface-container-low max-w-prose text-pretty" data-design-text-token="body-lg">
+                Planted in Fresno County soil, sun-dried on open vineyard trays, and packed at peak caramel sweetness for your kitchen.
+              </p>
+              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                <!-- COMPONENT: button-primary -->
+                <a href="#shop" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-on-primary">
+                  <span data-design-text-token="label-lg">Shop Harvest Packs</span>
+                </a>
+                <!-- COMPONENT: button-secondary -->
+                <a href="#sun-drying" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center rounded border border-light-surface-container-lowest bg-light-surface-container-lowest/95 text-light-primary px-gutter-lg py-gutter-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-lowest">
+                  <span data-design-text-token="label-lg">See the Sun-Drying Process</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Act 1: Planted in California -->
+      <section id="origin" class="py-section border-b border-light-outline-variant bg-light-surface">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <span class="font-label text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm">01 · Planted in California</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Rooted in the San Joaquin Valley sun belt.
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              Every Sun-Maid raisin begins as a Thompson Seedless grapevine planted within 100 miles of Kingsburg, California. Cool Sierra Nevada winters let the vines rest, while 100°F July afternoons build crisp natural sugars inside every cluster.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">850+</span>
+                <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Family grower farms</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">20° Brix</span>
+                <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Harvest sugar target</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">100 mi</span>
+                <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Valley growing radius</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="rounded border border-light-outline-variant bg-light-surface-container-low p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">California Vineyard Calendar</span>
+                <span class="font-label text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm">Fresno County</span>
+              </div>
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-start gap-gutter-md">
+                  <span class="material-symbols-outlined text-light-primary mt-0.5" aria-hidden="true">eco</span>
+                  <div>
+                    <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Spring Budbreak &amp; Trellis Canopy</h3>
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Growers balance leaf shade and sunlight so clusters ripen evenly without sunburn.</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-gutter-md">
+                  <span class="material-symbols-outlined text-sun-gold mt-0.5" aria-hidden="true">thermostat</span>
+                  <div>
+                    <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">August Dry-Down &amp; Soil Terracing</h3>
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Irrigation pauses in August and vineyard rows are smoothed facing south to capture maximum warmth.</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-gutter-md">
+                  <span class="material-symbols-outlined text-light-primary mt-0.5" aria-hidden="true">agriculture</span>
+                  <div>
+                    <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">September Hand Harvest</h3>
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Nearly four pounds of fresh green grapes are harvested to yield one pound of sun-dried raisins.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Act 2: How Raisins Are Sun-Dried -->
+      <section id="sun-drying" class="py-section border-b border-light-outline-variant bg-light-surface-container-low">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-6 order-2 lg:order-1">
+              <div class="aspect-[4/3] w-full overflow-hidden rounded border border-light-outline-variant bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCRWxP_BdOhe0pB-RwDlojtwiCm18NIhOLQKatl2zPn5hg0jUlSQ9pFQwvykI4aVR9SRIDDqDF2yx29n5dEAiYQPtiubs6YLiZgAjk5A-j8RIvjdSYusqKjNKE-LsFO1zMSIbDtcoCey_8qvkrZUIIyS27frlDynLcMWFTcF-Axc8pKGiLzA2B_0U8mAaiKAi7AmNOkg6rYqPKiuH4sS5fklNCq5v-nDFvArZdTlnhsl0t7DS0BOEr9ARrqw6uxmWkR" alt="Harvested green grapes drying on paper trays between California vineyard rows" class="w-full h-full object-cover">
+              </div>
+            </div>
+            <div class="lg:col-span-6 order-1 lg:order-2 flex flex-col gap-gutter-md">
+              <span class="font-label text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm">02 · The Sun-Drying Process</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                Dried by the sun, never rushed in an oven.
+              </h2>
+              <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+                Once picked, fresh grape clusters are spread onto clean paper trays right beside the vines. Over 17 to 21 dry September days, the California sun and sun-baked soil work together to turn green grapes into deep mahogany raisins.
+              </p>
+            </div>
+          </div>
+
+          <!-- 3-Stage Process Timeline -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-sm h-full">
+              <header class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-light-secondary uppercase tabular-nums" data-design-text-token="label-sm">Step 1 · Days 1–7</span>
+                <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Laid on Paper Trays</h3>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Clusters rest in single layers on 24×36-inch recycled paper trays sloped toward the afternoon sun.
+              </p>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-sm h-full">
+              <header class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-light-secondary uppercase tabular-nums" data-design-text-token="label-sm">Step 2 · Days 8–21</span>
+                <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Natural Caramelization</h3>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Tray temperatures reach 120°F–140°F, concentrating grape sugars before growers roll the trays to even out moisture.
+              </p>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-sm h-full">
+              <header class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-light-secondary uppercase tabular-nums" data-design-text-token="label-sm">Step 3 · Kingsburg Plant</span>
+                <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Pure Wash &amp; Laser Sort</h3>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Stems are removed, raisins are washed in pure water, and optical laser sorters inspect every berry before packing.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Act 3: Taste & Fruit Combinations -->
+      <section id="taste-pairings" class="py-section border-b border-light-outline-variant bg-light-surface">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-gutter-xl">
+
+          <!-- Taste Profile Split -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+              <span class="font-label text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm">03 · Taste &amp; Texture</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                Jammy caramel warmth with a tender, plump chew.
+              </h2>
+              <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+                Slow sun-drying locks in moisture at 15% while gently browning the fruit sugars—delivering notes of toasted brown sugar, dark fig, and bright grape tang with zero added sugar.
+              </p>
+              <div class="flex flex-col gap-gutter-sm pt-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-md">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Caramel Sweetness</span>
+                  <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">9 / 10</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+                  <div class="h-full bg-sun-gold w-[90%]"></div>
+                </div>
+
+                <div class="flex items-center justify-between gap-gutter-md pt-gutter-xs">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Bright Vineyard Tang</span>
+                  <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">6 / 10</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+                  <div class="h-full bg-light-primary w-[60%]"></div>
+                </div>
+
+                <div class="flex items-center justify-between gap-gutter-md pt-gutter-xs">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Plump Moisture &amp; Chew</span>
+                  <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">8 / 10</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+                  <div class="h-full bg-light-secondary w-[80%]"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6">
+              <div class="aspect-[4/3] w-full overflow-hidden rounded border border-light-outline-variant bg-light-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAgLICt_H4Z5KBhTTV7aRD2rXGOhrtwVbPIbj8jhLICWJ8H9vfLrHMA8Wx5BlK7O5kPS6MIpqmYSfysyCWOkm-9HUvtyPAB6PPcpPeaDSnf1-WDvIxfe5OrGNbP88kcsQke_hkm6XN4tT-6fmR19GBmCwdOn2XuHzjO9acVl6Z8a0SFEsGSElBuJg2tR8O-6gKRac50KesXBoawqwCz-RkZvynlND3Lfmun7RvkFwz6ny6ozWLuKq6L-NaUIg" alt="Plump glistening California sun-dried raisins in an ivory ceramic bowl" class="w-full h-full object-cover">
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Fruit Combinations Bar -->
+          <div class="rounded border border-light-outline-variant bg-light-surface-container-low p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-md">
+              <div>
+                <span class="font-label text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm">Fruit Combinations</span>
+                <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Pair California raisins with orchard fruits</h3>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant max-w-md" data-design-text-token="body-md">
+                Select a fruit to see how its acidity, crunch, or honeyed depth complements sun-dried raisins.
+              </p>
+            </div>
+
+            <!-- COMPONENT: tabs-horizontal -->
+            <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="flex flex-col gap-gutter-lg">
+              <div role="tablist" aria-label="Fruit pairing profiles" class="flex flex-wrap items-center gap-gutter-sm">
+                <button role="tab" id="tab-apple" aria-selected="true" aria-controls="panel-apple" tabindex="0" class="pairing-tab rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm font-label text-label-lg transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Honeycrisp Apple</span>
+                </button>
+                <button role="tab" id="tab-fig" aria-selected="false" aria-controls="panel-fig" tabindex="-1" class="pairing-tab rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-gutter-lg py-gutter-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                  <span data-design-text-token="label-lg">Black Mission Fig</span>
+                </button>
+                <button role="tab" id="tab-apricot" aria-selected="false" aria-controls="panel-apricot" tabindex="-1" class="pairing-tab rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-gutter-lg py-gutter-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                  <span data-design-text-token="label-lg">California Apricot</span>
+                </button>
+                <button role="tab" id="tab-cherry" aria-selected="false" aria-controls="panel-cherry" tabindex="-1" class="pairing-tab rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-gutter-lg py-gutter-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                  <span data-design-text-token="label-lg">Tart Cherry</span>
+                </button>
+              </div>
+
+              <!-- Panel 1: Apple -->
+              <div role="tabpanel" id="panel-apple" aria-labelledby="tab-apple" tabindex="0" class="pairing-panel grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center rounded border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg">
+                <div class="lg:col-span-5 aspect-[4/3] overflow-hidden rounded-sm bg-light-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrB7k8pfl9J_9gGSUz4tz85D_ha0ztNBERB4S-pqAa-4eQU8CAhSnYISaYDua1m1OW7Ms6-Dv-jdXK_UdEE-yO4AAofpqs3mRkXZRblIhFk3SNiv0yVid6ZoRm4twQnXOITfKm0g0fPj_XBy6R7SO-FbAKMUFl_WEen4JxerdIuN7ncGWqw7idskXLf-ZwNg_2XpOLDSfLPK8nKoOjL474WXzldoFHpw0ddbNfn8YMUsqHwgDgqbryoGVCY8NP8RxDc" alt="California raisins paired with sliced apples, figs, apricots, and almonds" class="w-full h-full object-cover">
+                </div>
+                <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+                  <span class="font-label text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm">Crisp Acidity × Deep Caramel</span>
+                  <h4 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Raisins + Honeycrisp Apple</h4>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Juicy, tart apple slices cut cleanly through the brown-sugar richness of California Sun-Dried Raisins. Fold both into warm steel-cut oats with cinnamon or toss with toasted walnuts and aged cheddar.
+                  </p>
+                  <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                    <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Best with: Classic 12oz Sun-Dried</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Panel 2: Fig -->
+              <div role="tabpanel" id="panel-fig" aria-labelledby="tab-fig" tabindex="0" hidden class="pairing-panel grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center rounded border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg">
+                <div class="lg:col-span-5 aspect-[4/3] overflow-hidden rounded-sm bg-light-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrB7k8pfl9J_9gGSUz4tz85D_ha0ztNBERB4S-pqAa-4eQU8CAhSnYISaYDua1m1OW7Ms6-Dv-jdXK_UdEE-yO4AAofpqs3mRkXZRblIhFk3SNiv0yVid6ZoRm4twQnXOITfKm0g0fPj_XBy6R7SO-FbAKMUFl_WEen4JxerdIuN7ncGWqw7idskXLf-ZwNg_2XpOLDSfLPK8nKoOjL474WXzldoFHpw0ddbNfn8YMUsqHwgDgqbryoGVCY8NP8RxDc" alt="California raisins paired with fresh Black Mission figs" class="w-full h-full object-cover">
+                </div>
+                <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+                  <span class="font-label text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm">Honeyed Jam × Seeded Crunch</span>
+                  <h4 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Raisins + Black Mission Fig</h4>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Two San Joaquin Valley classics: delicate fig seed crunch and floral honey notes layer seamlessly over sun-dried raisins. Serve on sourdough toast with whipped ricotta or a grazing board.
+                  </p>
+                  <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                    <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Best with: Golden Raisins 12oz</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Panel 3: Apricot -->
+              <div role="tabpanel" id="panel-apricot" aria-labelledby="tab-apricot" tabindex="0" hidden class="pairing-panel grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center rounded border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg">
+                <div class="lg:col-span-5 aspect-[4/3] overflow-hidden rounded-sm bg-light-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrB7k8pfl9J_9gGSUz4tz85D_ha0ztNBERB4S-pqAa-4eQU8CAhSnYISaYDua1m1OW7Ms6-Dv-jdXK_UdEE-yO4AAofpqs3mRkXZRblIhFk3SNiv0yVid6ZoRm4twQnXOITfKm0g0fPj_XBy6R7SO-FbAKMUFl_WEen4JxerdIuN7ncGWqw7idskXLf-ZwNg_2XpOLDSfLPK8nKoOjL474WXzldoFHpw0ddbNfn8YMUsqHwgDgqbryoGVCY8NP8RxDc" alt="California raisins paired with dried apricots" class="w-full h-full object-cover">
+                </div>
+                <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+                  <span class="font-label text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm">Bright Citrus × Amber Sweetness</span>
+                  <h4 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Raisins + California Apricot</h4>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Sun-ripened apricots add a bright, tangy stone-fruit lift that keeps savory grain bowls, Moroccan couscous, and afternoon trail mixes lively and balanced.
+                  </p>
+                  <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                    <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Best with: Orchard Fruit Medley 14oz</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Panel 4: Cherry -->
+              <div role="tabpanel" id="panel-cherry" aria-labelledby="tab-cherry" tabindex="0" hidden class="pairing-panel grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center rounded border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg">
+                <div class="lg:col-span-5 aspect-[4/3] overflow-hidden rounded-sm bg-light-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrB7k8pfl9J_9gGSUz4tz85D_ha0ztNBERB4S-pqAa-4eQU8CAhSnYISaYDua1m1OW7Ms6-Dv-jdXK_UdEE-yO4AAofpqs3mRkXZRblIhFk3SNiv0yVid6ZoRm4twQnXOITfKm0g0fPj_XBy6R7SO-FbAKMUFl_WEen4JxerdIuN7ncGWqw7idskXLf-ZwNg_2XpOLDSfLPK8nKoOjL474WXzldoFHpw0ddbNfn8YMUsqHwgDgqbryoGVCY8NP8RxDc" alt="California raisins paired with tart cherries" class="w-full h-full object-cover">
+                </div>
+                <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+                  <span class="font-label text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm">Ruby Zing × Toasted Sugar</span>
+                  <h4 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Raisins + Tart Montmorency Cherry</h4>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Sharp ruby-red cherries contrast the mellow caramel of Thompson Seedless raisins—ideal for dark chocolate bark, morning granola, and holiday brioche.
+                  </p>
+                  <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                    <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Best with: Classic 12oz + Medley</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Shop Section: Featured Sun-Maid Harvest Packs -->
+      <section id="shop" class="py-section bg-light-surface-container-low">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm">Direct From Kingsburg, CA</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+                Bring the California harvest home.
+              </h2>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-md" data-design-text-token="body-md">
+              Packed fresh from our grower cooperative with zero artificial preservatives or added sugar.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Product 1 -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="aspect-square w-full overflow-hidden rounded-sm bg-light-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDy_SlHlXEaVnYSTajlNK3ENh8a4XnAFD3dwrwCmnuRm5p3MVwjwn4zEYSTWyo13KVJkNYsDqSDJCZXKUKGf-8vSqzYGtB4ft1tySmhOCPQa2GOJle1RAybzBA7yLDBkYQHtQlgl06xTuXgW6P5ufTnbvC3IRHIyHtQplPlaUDxp13w8uZVZIx7K0h3KvE_rzyJ53DhQ5YIXhOmUTAziejMvSSSxJ5UQtf9fPIdgQA2FF3Vse_gUaQHdMUwqoyS" alt="Sun-Maid California Sun-Dried Raisins 12 oz" class="w-full h-full object-cover">
+                </div>
+                <header class="flex items-center justify-between gap-gutter-sm">
+                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">California Sun-Dried Raisins</h3>
+                  <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">12 oz</span>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Our flagship 21-day sun-dried Thompson Seedless raisins—deep caramel flavor for snacking and baking.
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-md">
+                <span class="font-title text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">$4.49</span>
+                <button type="button" data-add-item="California Sun-Dried Raisins (12 oz)" data-add-price="4.49" class="add-to-bag-btn inline-flex items-center justify-center rounded bg-light-primary text-light-on-primary px-gutter-md py-gutter-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                  <span data-design-text-token="label-lg">Add to Bag</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Product 2 -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="aspect-square w-full overflow-hidden rounded-sm bg-light-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCEbTZVfaUQxuU-zsdWXhLmgoevvDLfqEr54VmgxuNwmYfBX73TzqVCJN4jDJ3nv5fx7xwbmI9Pu91MBxpJ-xCeo_NoOTPRmSOU-pOyazTYjV_lMABBErJAEEjaPnI4cz9onPsZdMb6ubWO_O6hQ6pIicdxM1kvQnrtbf9xmJfUk-yDrQbS977UPcchAz8SbG3XtMXXlwj5cVkTQDOACTdcA4aFY1-8dkrfYXWk4Caqlk8qKQL5Nb1rnq2MYTE" alt="Sun-Maid California Golden Raisins 12 oz" class="w-full h-full object-cover">
+                </div>
+                <header class="flex items-center justify-between gap-gutter-sm">
+                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">California Golden Raisins</h3>
+                  <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">12 oz</span>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Luminous amber-gold berries with bright, floral orchard sweetness for savory pilafs and cheese boards.
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-md">
+                <span class="font-title text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">$4.99</span>
+                <button type="button" data-add-item="California Golden Raisins (12 oz)" data-add-price="4.99" class="add-to-bag-btn inline-flex items-center justify-center rounded bg-light-primary text-light-on-primary px-gutter-md py-gutter-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                  <span data-design-text-token="label-lg">Add to Bag</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Product 3 -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="aspect-square w-full overflow-hidden rounded-sm bg-light-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAi_MtouWVMq6tOFoQjsvK6spZu4086OOcz7DjOcK0MUkzuW7O0wzcor7vJnpbXY9i8z5k3F00RyepMSySkMFbdLmAhN_Bh14DTVtl702XVrwuJWrPJwWVpYsD6wU6EeJAQNESy-McHTO9OlRN7CM5h8K2if40LijfeoFYjPMZPgrBj1OkMWNTPmZ54BSpl29budJgILE0xeK7DGbR7W7-_8qQ4Kv-RE_iMyjW5Rt7UJoELHh979VOjyps" alt="Sun-Maid Orchard Fruit and Raisin Medley 14 oz" class="w-full h-full object-cover">
+                </div>
+                <header class="flex items-center justify-between gap-gutter-sm">
+                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Orchard Fruit &amp; Raisin Medley</h3>
+                  <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">14 oz</span>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Pre-paired California raisins blended with diced apricots and tart cranberries for oatmeal and trail mixes.
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-md">
+                <span class="font-title text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">$5.49</span>
+                <button type="button" data-add-item="Orchard Fruit &amp; Raisin Medley (14 oz)" data-add-price="5.49" class="add-to-bag-btn inline-flex items-center justify-center rounded bg-light-primary text-light-on-primary px-gutter-md py-gutter-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                  <span data-design-text-token="label-lg">Add to Bag</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface py-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-sun-gold text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">wb_sunny</span>
+          <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Sun-Maid Growers of California</span>
+        </div>
+        <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">
+          Kingsburg, CA · Grower-Owned Cooperative Since 1912
+        </span>
+      </div>
+    </footer>
+
+    <!-- Slide-Over Shopping Bag Drawer -->
+    <aside id="bag-drawer" aria-label="Shopping bag" class="hidden fixed inset-y-0 right-0 z-50 w-full max-w-md border-l border-light-outline-variant bg-light-surface shadow-lg flex flex-col">
+      <div class="p-gutter-lg border-b border-light-outline-variant flex items-center justify-between">
+        <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Your Harvest Bag</h2>
+        <button id="close-bag-btn" type="button" aria-label="Close shopping bag" class="inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div id="bag-items" class="flex-1 overflow-y-auto p-gutter-lg flex flex-col gap-gutter-md">
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+          Your bag is empty. Add a California harvest pack to get started.
+        </p>
+      </div>
+      <div class="p-gutter-lg border-t border-light-outline-variant bg-light-surface-container-low flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Subtotal</span>
+          <span id="bag-subtotal" class="font-title text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">$0.00</span>
+        </div>
+        <button id="checkout-btn" type="button" class="w-full inline-flex items-center justify-center rounded bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm font-label text-label-lg hover:bg-light-primary-container">
+          <span data-design-text-token="label-lg">Checkout Harvest Order</span>
+        </button>
+      </div>
+    </aside>
+
+  </div>
+
+  <script>
+    (function () {
+      const tabs = document.querySelectorAll('.pairing-tab');
+      const panels = document.querySelectorAll('.pairing-panel');
+
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const targetId = tab.getAttribute('aria-controls');
+          tabs.forEach((t) => {
+            const isSelected = t === tab;
+            t.setAttribute('aria-selected', String(isSelected));
+            t.setAttribute('tabindex', isSelected ? '0' : '-1');
+            if (isSelected) {
+              t.classList.remove('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface', 'hover:bg-light-surface-container');
+              t.classList.add('bg-light-primary', 'text-light-on-primary');
+            } else {
+              t.classList.remove('bg-light-primary', 'text-light-on-primary');
+              t.classList.add('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface', 'hover:bg-light-surface-container');
+            }
+          });
+          panels.forEach((p) => {
+            if (p.id === targetId) {
+              p.removeAttribute('hidden');
+            } else {
+              p.setAttribute('hidden', '');
+            }
+          });
+        });
+      });
+
+      const bag = new Map();
+      const bagDrawer = document.getElementById('bag-drawer');
+      const openBagBtn = document.getElementById('open-bag-btn');
+      const closeBagBtn = document.getElementById('close-bag-btn');
+      const bagCountEl = document.getElementById('bag-count');
+      const bagItemsEl = document.getElementById('bag-items');
+      const bagSubtotalEl = document.getElementById('bag-subtotal');
+      const checkoutBtn = document.getElementById('checkout-btn');
+
+      function renderBag() {
+        let count = 0;
+        let subtotal = 0;
+        bag.forEach((item) => {
+          count += item.qty;
+          subtotal += item.qty * item.price;
+        });
+        bagCountEl.textContent = String(count);
+        bagSubtotalEl.textContent = '$' + subtotal.toFixed(2);
+
+        if (count === 0) {
+          bagItemsEl.innerHTML = '<p class="font-body text-body-md text-light-on-surface-variant">Your bag is empty. Add a California harvest pack to get started.</p>';
+          return;
+        }
+
+        const rows = [];
+        bag.forEach((item, name) => {
+          rows.push(
+            '<div class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex items-center justify-between gap-gutter-md">' +
+              '<div>' +
+                '<div class="font-title text-title-md text-light-on-surface">' + name + '</div>' +
+                '<div class="font-label text-label-sm text-light-on-surface-variant tabular-nums">$' + item.price.toFixed(2) + ' × ' + item.qty + '</div>' +
+              '</div>' +
+              '<div class="flex items-center gap-gutter-xs">' +
+                '<button type="button" data-dec="' + name.replace(/"/g, '&quot;') + '" class="w-8 h-8 rounded border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low">-</button>' +
+                '<button type="button" data-inc="' + name.replace(/"/g, '&quot;') + '" class="w-8 h-8 rounded border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low">+</button>' +
+              '</div>' +
+            '</div>'
+          );
+        });
+        bagItemsEl.innerHTML = rows.join('');
+
+        bagItemsEl.querySelectorAll('[data-dec]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const key = btn.getAttribute('data-dec');
+            const entry = bag.get(key);
+            if (!entry) return;
+            if (entry.qty <= 1) bag.delete(key);
+            else entry.qty -= 1;
+            renderBag();
+          });
+        });
+        bagItemsEl.querySelectorAll('[data-inc]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const key = btn.getAttribute('data-inc');
+            const entry = bag.get(key);
+            if (entry) {
+              entry.qty += 1;
+              renderBag();
+            }
+          });
+        });
+      }
+
+      document.querySelectorAll('.add-to-bag-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const name = btn.getAttribute('data-add-item');
+          const price = parseFloat(btn.getAttribute('data-add-price'));
+          const existing = bag.get(name);
+          if (existing) {
+            existing.qty += 1;
+          } else {
+            bag.set(name, { price: price, qty: 1 });
+          }
+          renderBag();
+          bagDrawer.classList.remove('hidden');
+        });
+      });
+
+      openBagBtn.addEventListener('click', () => bagDrawer.classList.remove('hidden'));
+      closeBagBtn.addEventListener('click', () => bagDrawer.classList.add('hidden'));
+      checkoutBtn.addEventListener('click', () => {
+        if (bag.size > 0) {
+          bag.clear();
+          renderBag();
+          bagItemsEl.innerHTML = '<div class="rounded border border-light-outline-variant bg-light-surface-container-low p-gutter-md"><p class="font-title text-title-md text-light-primary">Order received for Kingsburg dispatch.</p><p class="font-body text-body-md text-light-on-surface-variant">Thank you for supporting California raisin growers.</p></div>';
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>
